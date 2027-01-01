@@ -1,6 +1,6 @@
 ---
 # defaults file for bbr
-bbr_ver: 1.9.74
+bbr_ver: 1.9.84
 bbr_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -192,3 +192,93 @@ bbr_checksums:
     linux-amd64: sha256:3f7002a1a1e514f0910dc7ebda158ac09ab0c4598f0c8c3f5da70be4627ca564
     # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.74/bbr-1.9.74-linux-arm64.sha256
     linux-arm64: sha256:df083d812c4721a678538d7748ee3d0358683db25d87e3af928c79117e7b58fb
+  '1.9.75':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.75/bbr-1.9.75-darwin-amd64
+    darwin-amd64: sha256:1e6698a04c65a5d82384b0e8411acc3c9d4f30192e929430f9c0a1111ac8652c
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.75/bbr-1.9.75-darwin-arm64
+    darwin-arm64: sha256:b70fee8d297be67ed3dda97b4b564af4c5fe4a6e0ec607909eca5cef9e9fc680
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.75/bbr-1.9.75-linux-amd64
+    linux-amd64: sha256:b6061052e2a37910f61ff90559566913f60ec37856b9502bda304883ac3222ea
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.75/bbr-1.9.75-linux-arm64
+    linux-arm64: sha256:a8883a5a395f8b6ad0969cc684df1b9eda7374120c7d703677cf8f52d6b90505
+  '1.9.76':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.76/bbr-1.9.76-darwin-amd64
+    darwin-amd64: sha256:6567e69236f7fa456b62eefcd408b329e8c61dc1ee927e13091c3315973fbdda
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.76/bbr-1.9.76-darwin-arm64
+    darwin-arm64: sha256:9b6d49a67ff20283338e56110d15847620593911dfb8a614c94e3b96cd16110e
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.76/bbr-1.9.76-linux-amd64
+    linux-amd64: sha256:e693cef7b253165f83cab5b25b3d58cf082dca1a7d0af724ec162faca2587ee1
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.76/bbr-1.9.76-linux-arm64
+    linux-arm64: sha256:8f3ff8f8f25af388eaaf2383330c21953fd84b080b2839afef6a29f6d6646a04
+  '1.9.77':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.77/bbr-1.9.77-darwin-amd64
+    darwin-amd64: sha256:b79a03ce637d2fceb833a467d6f8fa0778f4cf695ab1ca94b926a00c474eadd6
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.77/bbr-1.9.77-darwin-arm64
+    darwin-arm64: sha256:f9dac30ecd77aba43158ba9e86130a6104300e80409990b17bc37aa378b94dfa
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.77/bbr-1.9.77-linux-amd64
+    linux-amd64: sha256:2a764f59cbeaaaa0a62135be077e72de55bfe3cd88dcf7a0ffd9b6513ba1626d
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.77/bbr-1.9.77-linux-arm64
+    linux-arm64: sha256:5fefb1f7716eea41e9d538aab3740cb9c731f39615f03e5b50ddcadf7b07a897
+  '1.9.78':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.78/bbr-1.9.78-darwin-amd64
+    darwin-amd64: sha256:967c5d047d0759ed40891c12819cfce183cdb311014e2c893e001a6bd7e5aa6c
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.78/bbr-1.9.78-darwin-arm64
+    darwin-arm64: sha256:7be16ca2d419e08bb9542db1665e4f7ca8b94199878fe1037a601da661fa328e
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.78/bbr-1.9.78-linux-amd64
+    linux-amd64: sha256:cb7376c82d1b358f8fbe5bc1fff34a9b622b2596644680ec98bbb87f79152e94
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.78/bbr-1.9.78-linux-arm64
+    linux-arm64: sha256:c35cc0b0555f0babdcc8ea09bccf1728a944e899f05e0b5c0ff57b4ea20eead6
+  '1.9.79':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.79/bbr-1.9.79-darwin-amd64
+    darwin-amd64: sha256:b9e3cdf62d281ac73b192c41998c8f947de1d794ae133ee3e619b62a6f2b0aac
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.79/bbr-1.9.79-darwin-arm64
+    darwin-arm64: sha256:eaefbadb283342297f2e71e9d45fe23a246a6b47f55ccef68bddac4abd2dfe51
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.79/bbr-1.9.79-linux-amd64
+    linux-amd64: sha256:4c99e6fa6d0a44be6c6c782f09c9d40b56b9b9e6bfb58af8558100ee7341833e
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.79/bbr-1.9.79-linux-arm64
+    linux-arm64: sha256:75fe5504a20eae94507ca7d55b3dd6d254845413c3081cb5bb6a8e0cb2346db0
+  '1.9.80':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.80/bbr-1.9.80-darwin-amd64
+    darwin-amd64: sha256:ae377bbeaf0ed35461004038b8126faf7787928ee591c24f3a75c41ecd810138
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.80/bbr-1.9.80-darwin-arm64
+    darwin-arm64: sha256:1f8d45c33206239084c78c90d7deae33605c4122a6a23048b473b4dbedb03403
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.80/bbr-1.9.80-linux-amd64
+    linux-amd64: sha256:2d7c6260d43867bc945052c42701986e172ca0129b1b414f616432de66b90f6c
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.80/bbr-1.9.80-linux-arm64
+    linux-arm64: sha256:371701817f6f52733b740dcf79015b26904bef8c978650c618009c8a34b5b468
+  '1.9.81':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.81/bbr-1.9.81-darwin-amd64
+    darwin-amd64: sha256:dac6d405a8a559e97cd9e775ad6790d5742159610518f8d7ce96fb2bc40381f3
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.81/bbr-1.9.81-darwin-arm64
+    darwin-arm64: sha256:7a9cf3bf89a7944264117ce993250d294dc01e4e3df261302fc05839cc3ed71d
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.81/bbr-1.9.81-linux-amd64
+    linux-amd64: sha256:085dc93f8ddf4a7853a219482261f4ceec04dd2764577584da9fb6b45c62f59f
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.81/bbr-1.9.81-linux-arm64
+    linux-arm64: sha256:d86e015580e359abee7ae15e16b7cddbdff1fddec4ed117029ca04736301b31b
+  '1.9.82':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.82/bbr-1.9.82-darwin-amd64
+    darwin-amd64: sha256:c5867cc9d6052cf3e637e737ad81b6ead93a01d8966520163da5d3ddb100e8ea
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.82/bbr-1.9.82-darwin-arm64
+    darwin-arm64: sha256:409913e67d86f5742d51b829c50802d43215e0eb6cc4a297b11c6eb6e4e07946
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.82/bbr-1.9.82-linux-amd64
+    linux-amd64: sha256:5cbd221d9ca0edecadb92cf429c143410cfe6f747768f426252c521eca0b2141
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.82/bbr-1.9.82-linux-arm64
+    linux-arm64: sha256:e96d4d8bb5f5a013f2b2f633e59dcc5e6fa4f2d12a03af758c8fa4a1382d43c5
+  '1.9.83':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.83/bbr-1.9.83-darwin-amd64
+    darwin-amd64: sha256:824e1ac4071f3209fd2f67de4ee0fcc3650ae4a3f1548c85e181bc14895552ed
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.83/bbr-1.9.83-darwin-arm64
+    darwin-arm64: sha256:53865b1ba2ddfd1adffb905f61f49a8ba96524458dd881bdd2ec280ae8dad240
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.83/bbr-1.9.83-linux-amd64
+    linux-amd64: sha256:365394ae2bc67761ac9754f1031d348180350cec4996fc5982e4d986aced4a62
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.83/bbr-1.9.83-linux-arm64
+    linux-arm64: sha256:3d24d9ddbd2c072732e27642c5f6de73f02804caf58509408b5be994bcfd376b
+  '1.9.84':
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.84/bbr-1.9.84-darwin-amd64
+    darwin-amd64: sha256:40c951ddeadd01b6baee4f99c7b8b6d1098ef485ca66d985fba609ddad153b39
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.84/bbr-1.9.84-darwin-arm64
+    darwin-arm64: sha256:75f889bc78dd009ed8cf915d6a73012c657bc34a8413502c9c06ca4018015645
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.84/bbr-1.9.84-linux-amd64
+    linux-amd64: sha256:796a769d49770d53277732c89f96cb4e31cd2c02881db64f024dc46285145000
+    # https://github.com/cloudfoundry-incubator/bosh-backup-and-restore/releases/download/v1.9.84/bbr-1.9.84-linux-arm64
+    linux-arm64: sha256:491d46cb2720c79b21d990350f1f667b46178121b8340635512abef1477a91ea
